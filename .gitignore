@@ -1,0 +1,19 @@
+# Godot 生成缓存
+.godot/
+
+# 构建/导出目录
+build/
+builds/
+export/
+
+# Windows
+Thumbs.db
+Desktop.ini
+
+# VS Code / JetBrains 本地配置
+.vscode/
+.idea/
+
+# 临时文件
+*.tmp
+*.log
