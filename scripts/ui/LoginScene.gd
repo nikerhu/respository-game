@@ -906,9 +906,7 @@ func _cycle_accessory(delta: int) -> void:
 	_apply_diy_to_avatar()
 
 func _randomize_appearance() -> void:
-	cur_gender = "male" if randf() > 0.5 else "female"
-	_update_toggle_button_style(gender_male_btn, cur_gender == "male")
-	_update_toggle_button_style(gender_female_btn, cur_gender == "female")
+	# 性别必须固定，仅随机发型、肤色、衣物及配饰
 	cur_skin_idx = randi() % GameState.SKIN_OPTIONS.size()
 	var hair_sz = CharacterCustomizer.get_hair_styles(cur_gender).size()
 	cur_hair_idx = randi() % hair_sz

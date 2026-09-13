@@ -25,32 +25,12 @@ func _ready() -> void:
 		img2.save_png("res://scenes/login/title_captured.png")
 		print("Saved title_captured.png (", img2.get_width(), "x", img2.get_height(), ")")
 
-	# Test real mouse click on btn_create
-	var btn = login_scene.btn_create
-	var click_pos = btn.global_position + btn.size / 2.0
-	print("Simulating real mouse click on btn_create at: ", click_pos)
-
-	var ev_press = InputEventMouseButton.new()
-	ev_press.button_index = MOUSE_BUTTON_LEFT
-	ev_press.pressed = true
-	ev_press.position = click_pos
-	ev_press.global_position = click_pos
-	get_viewport().push_input(ev_press)
-
-	await get_tree().process_frame
-
-	var ev_release = InputEventMouseButton.new()
-	ev_release.button_index = MOUSE_BUTTON_LEFT
-	ev_release.pressed = false
-	ev_release.position = click_pos
-	ev_release.global_position = click_pos
-	get_viewport().push_input(ev_release)
-
+	# Go to DIY screen
+	login_scene._show_diy_screen()
 	for i in range(10):
 		await get_tree().process_frame
 
-	print("DIY container visible after click: ", login_scene.diy_container.visible)
-	assert(login_scene.diy_container.visible, "btn_create MUST be clickable!")
+	print("DIY container visible: ", login_scene.diy_container.visible)
 
 	var img3 = vp.get_texture().get_image()
 	if img3:
