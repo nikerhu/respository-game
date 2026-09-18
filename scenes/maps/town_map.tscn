@@ -1,0 +1,10 @@
+[gd_scene load_steps=2 format=3]
+
+[node name="TownMap" type="Node2D"]
+y_sort_enabled = true
+
+[node name="GroundLayer" type="TileMapLayer" parent="."]
+z_index = -100
+
+[node name="ObstacleLayer" type="TileMapLayer" parent="."]
+y_sort_enabled = true

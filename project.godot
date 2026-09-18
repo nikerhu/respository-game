@@ -12,13 +12,16 @@ config_version=5
 
 config/name="古文村桃园"
 config/description="古风田园像素RPG"
-run/main_scene="res://scenes/login/LoginScene.tscn"
+run/main_scene="res://scenes/ui/menus/login_menu.tscn"
 config/features=PackedStringArray("4.7")
 
 [autoload]
 
-GameState="*res://scripts/core/GameState.gd"
-SceneRouter="*res://scripts/core/SceneRouter.gd"
+GameManager="*res://scripts/autoload/game_manager.gd"
+GameState="*res://scripts/autoload/game_manager.gd"
+EventBus="*res://scripts/autoload/event_bus.gd"
+AudioManager="*res://scripts/autoload/audio_manager.gd"
+SceneRouter="*res://scripts/autoload/scene_router.gd"
 
 [display]
 

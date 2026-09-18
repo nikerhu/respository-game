@@ -1,101 +1,31 @@
-# 归乡田园 v0.4 — 按最新反馈重新整理
+# 《古文村桃园》 (Chinese Rural Village Game)
 
-本版专门修复你截图里指出的 4 个问题。
+一款基于 **Godot Engine 4.7.2** 开发的高品质古风田园像素风格 RPG 游戏。
 
-## 已修改
+---
 
-### 1. 登录页面
-- 仅展示唯一个人主角形象（纯正像素风），删除旧版男女多选卡片。
-- 主角默认姓名：`阿山`，玩家可直接在输入框中按需修改。
-- 界面居中展示角色，点击“登录游戏”直接进入流程。
+## 🌟 核心特色与架构
 
-### 2. 漫画改成真正的“一画面一画面播放”
-不再把 6 格漫画整张显示出来。
+- **标准模块化架构**：严格遵循高内聚、实体独立的目录规范，场景、角色、道具、地图、UI 分层清晰。
+- **星露谷原版标准农场地貌**：忠实还原 64×52（2048×1664 px）经典田园布局，包含自家庭院中式农舍、先祖神龛、温室废墟、双自然池塘及茂密微地貌植被。
+- **16-bit 像素艺术树木与道具**：包含圆树冠、银杏、枫树、红枫、水蜜桃树、高山松与老橡树，支持受击震颤晃动、玩家遮挡半透明与掉落物收集。
+- **全局单例系统**：`GameManager`（时间与数值）、`EventBus`（解耦信号总线）、`AudioManager`（音频管理）、`SceneRouter`（平滑路由）。
 
-现在流程：
+---
 
-`画面1 → 下一画面 → 画面2 → ... → 画面6 → 进入乡村`
+## 📂 项目目录规范与全文件说明
 
-资源已经拆成：
+本项目实行严格的文件目录规范。关于全工程每一级目录及每个文件的详细说明，请参阅：
 
-```text
-assets/comics/male_panels/panel_1.png ~ panel_6.png
-```
+👉 **[项目目录结构与全文件说明规范文档 (docs/PROJECT_DIRECTORY_STRUCTURE.md)](docs/PROJECT_DIRECTORY_STRUCTURE.md)**
 
-### 3. 玩家角色标准 Sprite Sheet
-人物统一使用标准像素风精灵表及动作序列图：
+> [!IMPORTANT]
+> **维护规范：每次新增、修改、重命名或删除文件，都必须同步更新 `docs/PROJECT_DIRECTORY_STRUCTURE.md`！**
 
-```text
-assets/sprites/player/player_sprite_sheet.png
-assets/sprites/player/player_sprite_frames.tres
-assets/sprites/player/walk/ (walk_down, walk_up, walk_left, walk_right)
-assets/sprites/player/idle/ (idle_down, idle_up, idle_left, idle_right)
-assets/sprites/player/tools/ (hoe, watering, fishing)
-```
+---
 
-- 标准 AnimatedSprite2D SpriteFrames 配置
-- 单帧 32×32，透明背景，横向排列
-- 最近邻像素缩放
-- 严格纠正左右行走与待机朝向
-- 四方向行走与待机状态机驱动，支持农具扩展动作
+## 🚀 快速启动
 
-### 4. 删除地图原来自带的人物
-地图中央原先印在背景图上的女角色已经从 `village_map.png` 中清除，游戏里只显示真正可移动的玩家角色。
-
-地图位置：
-
-```text
-assets/maps/village_map.png
-```
-
-## 运行
-
-Godot 4.x：
-
-1. 解压 ZIP。
-2. Godot 项目管理器 → 导入。
-3. 选择 `project.godot`。
-4. 运行。
-
-## 操作
-- WASD / 方向键：移动
-- E：交互 / 进入家中 / 继续爸爸对话
-- Enter：漫画下一画面 / 对话继续
-
-## 当前流程
-
-```text
-启动
- ↓
-创建角色
- ↓
-女 / 男二选一
- ↓
-一个姓名输入框（默认姓名，可修改）
- ↓
-登录游戏
- ↓
-漫画画面1
- ↓
-画面2
- ↓
-画面3
- ↓
-画面4
- ↓
-画面5
- ↓
-画面6
- ↓
-唯一乡村地图
- ↓
-移动寻找自己的家
- ↓
-门口按 E
- ↓
-进入家中剧情层
- ↓
-与爸爸第一次沟通
-```
-
-目录继续使用英文，主要 GDScript 均有中文注释。
+1. 使用 **Godot 4.7.2** 或更高兼容版本打开工程目录。
+2. 主入口场景位于：`res://scenes/ui/menus/login_menu.tscn`（或通过 `res://scenes/boot/Boot.tscn` 引导）。
+3. 按 `F5` 即可运行游戏，体验从开场全景画卷、角色创建、剧情分镜漫画到进入 64×52 主农场大世界的完整游戏流程。

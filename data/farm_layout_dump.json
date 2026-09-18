@@ -1,0 +1,51 @@
+{
+	"cave_pos": [
+		864,
+		128
+	],
+	"door_pos": [
+		1600,
+		420
+	],
+	"east_pond_pos": [
+		1872,
+		784
+	],
+	"greenhouse_pos": [
+		704,
+		320
+	],
+	"house_pos": [
+		1600,
+		350
+	],
+	"mailbox_pos": [
+		1740,
+		420
+	],
+	"map_size": [
+		64,
+		52
+	],
+	"pixel_size": [
+		2048,
+		1664
+	],
+	"player_pos": [
+		64.0,
+		196.695098876953
+	],
+	"shipping_bin_pos": [
+		1820,
+		420
+	],
+	"shrine_pos": [
+		128,
+		160
+	],
+	"south_pond_pos": [
+		1008,
+		1392
+	],
+	"tree_count": 39
+}

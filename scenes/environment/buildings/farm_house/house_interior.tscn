@@ -1,0 +1,38 @@
+[gd_scene load_steps=5 format=3]
+
+[ext_resource type="Texture2D" path="res://assets/interior/home_interior.png" id="1_interior"]
+[ext_resource type="Script" path="res://scenes/environment/buildings/farm_house/door_teleporter.gd" id="2_door"]
+
+[sub_resource type="RectangleShape2D" id="Rect_exit_trigger"]
+size = Vector2(40, 20)
+
+[sub_resource type="RectangleShape2D" id="Rect_wall_top"]
+size = Vector2(480, 20)
+
+[node name="HouseInterior" type="Node2D"]
+y_sort_enabled = true
+
+[node name="InteriorBackground" type="Sprite2D" parent="."]
+texture_filter = 1
+position = Vector2(640, 360)
+scale = Vector2(2, 2)
+texture = ExtResource("1_interior")
+
+[node name="ExitDoor" type="Area2D" parent="."]
+position = Vector2(640, 520)
+collision_layer = 0
+collision_mask = 1
+script = ExtResource("2_door")
+target_scene_path = "res://scenes/maps/farm_main_map.tscn"
+prompt_text = "按 E 出门"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="ExitDoor"]
+shape = SubResource("Rect_exit_trigger")
+
+[node name="Walls" type="StaticBody2D" parent="."]
+collision_layer = 1
+collision_mask = 1
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Walls"]
+position = Vector2(640, 200)
+shape = SubResource("Rect_wall_top")

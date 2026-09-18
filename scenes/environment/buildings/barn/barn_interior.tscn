@@ -1,0 +1,20 @@
+[gd_scene load_steps=3 format=3]
+
+[ext_resource type="Script" path="res://scenes/environment/buildings/farm_house/door_teleporter.gd" id="1_door"]
+
+[sub_resource type="RectangleShape2D" id="Rect_exit"]
+size = Vector2(40, 20)
+
+[node name="BarnInterior" type="Node2D"]
+y_sort_enabled = true
+
+[node name="ExitDoor" type="Area2D" parent="."]
+position = Vector2(640, 520)
+collision_layer = 0
+collision_mask = 1
+script = ExtResource("1_door")
+target_scene_path = "res://scenes/maps/farm_main_map.tscn"
+prompt_text = "按 E 离开畜棚"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="ExitDoor"]
+shape = SubResource("Rect_exit")

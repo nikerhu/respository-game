@@ -1,0 +1,279 @@
+[gd_resource type="SpriteFrames" load_steps=33 format=3]
+
+[ext_resource type="Texture2D" path="res://assets/sprites/player/presets/female_1/idle/idle_down.png" id="1_idledown"]
+[ext_resource type="Texture2D" path="res://assets/sprites/player/presets/female_1/idle/idle_up.png" id="2_idleup"]
+[ext_resource type="Texture2D" path="res://assets/sprites/player/presets/female_1/idle/idle_left.png" id="3_idleleft"]
+[ext_resource type="Texture2D" path="res://assets/sprites/player/presets/female_1/idle/idle_right.png" id="4_idleright"]
+[ext_resource type="Texture2D" path="res://assets/sprites/player/presets/female_1/walk/walk_down.png" id="5_walkdown"]
+[ext_resource type="Texture2D" path="res://assets/sprites/player/presets/female_1/walk/walk_up.png" id="6_walkup"]
+[ext_resource type="Texture2D" path="res://assets/sprites/player/presets/female_1/walk/walk_left.png" id="7_walkleft"]
+[ext_resource type="Texture2D" path="res://assets/sprites/player/presets/female_1/walk/walk_right.png" id="8_walkright"]
+[ext_resource type="Texture2D" path="res://assets/sprites/player/presets/female_1/tools/hoe.png" id="9_hoe"]
+[ext_resource type="Texture2D" path="res://assets/sprites/player/presets/female_1/tools/watering.png" id="10_watering"]
+[ext_resource type="Texture2D" path="res://assets/sprites/player/presets/female_1/tools/fishing.png" id="11_fishing"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_wd0"]
+atlas = ExtResource("5_walkdown")
+region = Rect2(0, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_wd1"]
+atlas = ExtResource("5_walkdown")
+region = Rect2(32, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_wd2"]
+atlas = ExtResource("5_walkdown")
+region = Rect2(64, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_wd3"]
+atlas = ExtResource("5_walkdown")
+region = Rect2(96, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_wu0"]
+atlas = ExtResource("6_walkup")
+region = Rect2(0, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_wu1"]
+atlas = ExtResource("6_walkup")
+region = Rect2(32, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_wu2"]
+atlas = ExtResource("6_walkup")
+region = Rect2(64, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_wu3"]
+atlas = ExtResource("6_walkup")
+region = Rect2(96, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_wl0"]
+atlas = ExtResource("7_walkleft")
+region = Rect2(0, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_wl1"]
+atlas = ExtResource("7_walkleft")
+region = Rect2(32, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_wl2"]
+atlas = ExtResource("7_walkleft")
+region = Rect2(64, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_wl3"]
+atlas = ExtResource("7_walkleft")
+region = Rect2(96, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_wr0"]
+atlas = ExtResource("8_walkright")
+region = Rect2(0, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_wr1"]
+atlas = ExtResource("8_walkright")
+region = Rect2(32, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_wr2"]
+atlas = ExtResource("8_walkright")
+region = Rect2(64, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_wr3"]
+atlas = ExtResource("8_walkright")
+region = Rect2(96, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_hoe0"]
+atlas = ExtResource("9_hoe")
+region = Rect2(0, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_hoe1"]
+atlas = ExtResource("9_hoe")
+region = Rect2(32, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_hoe2"]
+atlas = ExtResource("9_hoe")
+region = Rect2(64, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_hoe3"]
+atlas = ExtResource("9_hoe")
+region = Rect2(96, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_wat0"]
+atlas = ExtResource("10_watering")
+region = Rect2(0, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_wat1"]
+atlas = ExtResource("10_watering")
+region = Rect2(32, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_wat2"]
+atlas = ExtResource("10_watering")
+region = Rect2(64, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_wat3"]
+atlas = ExtResource("10_watering")
+region = Rect2(96, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_fis0"]
+atlas = ExtResource("11_fishing")
+region = Rect2(0, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_fis1"]
+atlas = ExtResource("11_fishing")
+region = Rect2(32, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_fis2"]
+atlas = ExtResource("11_fishing")
+region = Rect2(64, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_fis3"]
+atlas = ExtResource("11_fishing")
+region = Rect2(96, 0, 32, 32)
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_idledown")
+}],
+"loop": true,
+"name": &"idle_down",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_idleup")
+}],
+"loop": true,
+"name": &"idle_up",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("3_idleleft")
+}],
+"loop": true,
+"name": &"idle_left",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("4_idleright")
+}],
+"loop": true,
+"name": &"idle_right",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_wd0")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_wd1")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_wd2")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_wd3")
+}],
+"loop": true,
+"name": &"walk_down",
+"speed": 8.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_wu0")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_wu1")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_wu2")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_wu3")
+}],
+"loop": true,
+"name": &"walk_up",
+"speed": 8.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_wl0")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_wl1")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_wl2")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_wl3")
+}],
+"loop": true,
+"name": &"walk_left",
+"speed": 8.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_wr0")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_wr1")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_wr2")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_wr3")
+}],
+"loop": true,
+"name": &"walk_right",
+"speed": 8.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_hoe0")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_hoe1")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_hoe2")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_hoe3")
+}],
+"loop": false,
+"name": &"hoe",
+"speed": 6.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_wat0")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_wat1")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_wat2")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_wat3")
+}],
+"loop": false,
+"name": &"watering",
+"speed": 6.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_fis0")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_fis1")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_fis2")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_fis3")
+}],
+"loop": false,
+"name": &"fishing",
+"speed": 6.0
+}]

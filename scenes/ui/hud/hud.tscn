@@ -1,0 +1,60 @@
+[gd_scene load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scenes/ui/hud/hud.gd" id="1_hud"]
+
+[node name="HUD" type="CanvasLayer"]
+script = ExtResource("1_hud")
+
+[node name="MarginContainer" type="MarginContainer" parent="."]
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -220.0
+offset_bottom = 120.0
+grow_horizontal = 0
+theme_override_constants/margin_top = 16
+theme_override_constants/margin_right = 16
+
+[node name="TopRight" type="PanelContainer" parent="MarginContainer"]
+layout_mode = 2
+
+[node name="StatusBox" type="VBoxContainer" parent="MarginContainer/TopRight"]
+layout_mode = 2
+
+[node name="TimeLabel" type="Label" parent="MarginContainer/TopRight/StatusBox"]
+layout_mode = 2
+text = "春季 1日 06:00"
+
+[node name="GoldBox" type="HBoxContainer" parent="MarginContainer/TopRight/StatusBox"]
+layout_mode = 2
+
+[node name="Icon" type="Label" parent="MarginContainer/TopRight/StatusBox/GoldBox"]
+layout_mode = 2
+text = "💰"
+
+[node name="GoldLabel" type="Label" parent="MarginContainer/TopRight/StatusBox/GoldBox"]
+layout_mode = 2
+text = "500 文"
+
+[node name="StaminaBar" type="ProgressBar" parent="MarginContainer/TopRight/StatusBox"]
+custom_minimum_size = Vector2(160, 16)
+layout_mode = 2
+value = 100.0
+show_percentage = false
+
+[node name="BottomCenter" type="MarginContainer" parent="."]
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -240.0
+offset_top = -64.0
+offset_right = 240.0
+grow_horizontal = 2
+grow_vertical = 0
+theme_override_constants/margin_bottom = 12
+
+[node name="HotbarContainer" type="HBoxContainer" parent="BottomCenter"]
+layout_mode = 2
+alignment = 1

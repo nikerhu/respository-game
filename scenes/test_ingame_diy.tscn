@@ -1,6 +1,0 @@
-[gd_scene load_steps=2 format=3]
-
-[ext_resource type="Script" path="res://scripts/test_ingame_diy.gd" id="1_testdiy"]
-
-[node name="TestInGameDIY" type="Node"]
-script = ExtResource("1_testdiy")

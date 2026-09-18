@@ -1,0 +1,42 @@
+[gd_scene load_steps=5 format=3]
+
+[ext_resource type="Texture2D" path="res://assets/tiles/decor_village/rural_farmhouse.png" id="1_house"]
+[ext_resource type="Texture2D" path="res://assets/tiles/decor_village/house_shadow.png" id="2_shadow"]
+[ext_resource type="Script" path="res://scenes/environment/buildings/farm_house/door_teleporter.gd" id="3_door"]
+
+[sub_resource type="RectangleShape2D" id="Rect_house_col"]
+size = Vector2(170, 75)
+
+[sub_resource type="RectangleShape2D" id="Rect_door_trigger"]
+size = Vector2(36, 30)
+
+[node name="FarmHouse" type="StaticBody2D"]
+y_sort_enabled = true
+collision_layer = 1
+collision_mask = 1
+
+[node name="Shadow" type="Sprite2D" parent="."]
+texture_filter = 1
+position = Vector2(0, 15)
+scale = Vector2(2, 2)
+texture = ExtResource("2_shadow")
+
+[node name="BuildingSprite" type="Sprite2D" parent="."]
+texture_filter = 1
+position = Vector2(0, -60)
+scale = Vector2(2, 2)
+texture = ExtResource("1_house")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+position = Vector2(0, -10)
+shape = SubResource("Rect_house_col")
+
+[node name="DoorTeleporter" type="Area2D" parent="."]
+position = Vector2(0, 25)
+collision_layer = 0
+collision_mask = 1
+script = ExtResource("3_door")
+prompt_text = "按 E 进屋歇息"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="DoorTeleporter"]
+shape = SubResource("Rect_door_trigger")
